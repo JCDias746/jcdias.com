@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>STRIPPED · Liderando Sem Título</title>
-<meta name="description" content="STRIPPED · Liderando Sem Título, o treinamento gravado de J.C. Dias. Em 10 aulas, pare de liderar pelo cargo e comece a liderar pelo que é seu. Por R$297, acesso imediato.">
+<meta name="description" content="STRIPPED · Liderando Sem Título, o treinamento gravado de J.C. Dias. Em 13 aulas, pare de liderar pelo cargo e comece a liderar pelo que é seu. Preço de fundador R$297, acesso imediato.">
 <meta property="og:title" content="STRIPPED · Liderando Sem Título, treinamento de J.C. Dias">
-<meta property="og:description" content="Leia a sua própria liderança. 10 aulas gravadas + caderno. Por R$297.">
+<meta property="og:description" content="Leia a sua própria liderança. 13 aulas gravadas + caderno + bônus. Preço de fundador R$297.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -82,6 +82,7 @@ b{color:var(--ink);font-weight:700}
 .video{text-align:center;background:var(--band)}
 .vbox{position:relative;width:320px;max-width:84%;margin:16px auto 0;aspect-ratio:9/16;border-radius:10px;overflow:hidden;box-shadow:0 26px 50px -24px rgba(20,14,6,.5);background:#14110d}
 .vbox>img{width:100%;height:100%;object-fit:cover;display:block}
+.vbox>video{width:100%;height:100%;object-fit:cover;display:block;background:#14110d}
 .vbox .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(20,14,6,.2)}
 .vbox .play i{width:70px;height:70px;border-radius:50%;background:rgba(224,96,28,.95);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px -6px rgba(0,0,0,.55)}
 .vbox .play i::after{content:"";border-left:22px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px}
@@ -208,6 +209,32 @@ footer small{font-size:.78rem;letter-spacing:.04em;text-transform:uppercase}
 footer .legal{margin:16px 0 0;font-size:.82rem}
 footer .legal a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
 footer .legal a:hover{color:var(--accent)}
+
+/* oferta: stack de valor + bonus + preco de fundador */
+.inc li .iv{display:flex;justify-content:space-between;gap:12px;width:100%;align-items:baseline}
+.inc li .pv{color:var(--muted);font-weight:700;font-size:.88rem;white-space:nowrap}
+.inc li.bonus::before{content:"★"}
+.inc li.bonus{color:var(--ink);font-weight:600}
+.inc li.bonus .pv{color:var(--accent)}
+.valrow{font-size:.95rem;color:var(--muted);margin:0 0 2px;display:flex;align-items:baseline;gap:8px}
+.valrow s{color:var(--muted)}
+.valrow b{color:var(--ink)}
+.foundernote{font-size:.86rem;color:var(--accent-dk);font-weight:700;margin:12px 0 0;display:flex;align-items:center;gap:8px}
+.foundernote::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+.reframe{font-size:.9rem;color:var(--soft);margin:10px 0 0;background:#FBEEDD;border:1px solid #EFCE9C;border-radius:8px;padding:10px 14px}
+.reframe b{color:#7a5a16}
+.secure{display:flex;align-items:center;gap:8px;margin:14px 0 0;font-size:.82rem;color:var(--soft);font-weight:600}
+.secure svg{flex:0 0 auto}
+.pays{display:flex;gap:8px;align-items:center;margin:10px 0 0;flex-wrap:wrap}
+.pays span{font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);background:var(--band);border:1px solid var(--line);border-radius:5px;padding:5px 10px}
+
+/* barra fixa de CTA no mobile */
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;align-items:center;justify-content:space-between;gap:12px;background:var(--bg2);border-top:1px solid var(--line);box-shadow:0 -10px 30px -18px rgba(20,14,6,.5);padding:11px 16px calc(11px + env(safe-area-inset-bottom))}
+.stickybar .sp{line-height:1.1}
+.stickybar .sp b{font-family:var(--disp);font-weight:400;font-size:1.5rem;color:var(--ink);display:block}
+.stickybar .sp small{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.stickybar .cta{padding:13px 20px;font-size:.92rem;box-shadow:none;flex:0 0 auto}
+@media(max-width:720px){.stickybar{display:flex}body{padding-bottom:74px}}
 </style>
 </head>
 <body>
@@ -227,12 +254,24 @@ footer .legal a:hover{color:var(--accent)}
     <div class="col">
       <p class="eyebrow">O líder que as pessoas escolhem seguir</p>
       <h1>Lidere pelo que é <span class="accent">seu</span>,<br>não pelo cargo.</h1>
-      <p class="sub">Existe um líder dentro de você que não precisa de crachá pra ser seguido. <b>STRIPPED · Liderando Sem Título</b> é o caminho até ele: 10 aulas curtas, no seu ritmo, pra você parar de liderar pela cadeira e começar a liderar pelo que ninguém pode te tirar.</p>
+      <p class="sub">Existe um líder dentro de você que não precisa de crachá pra ser seguido. <b>STRIPPED · Liderando Sem Título</b> é o caminho até ele: 13 aulas curtas, no seu ritmo, pra você parar de liderar pela cadeira e começar a liderar pelo que ninguém pode te tirar.</p>
       <a class="cta" href="https://pay.hotmart.com/Y108191253K?checkoutMode=10" target="_blank" rel="noopener">Quero entrar agora por R$297</a>
-      <p class="cta-note">Acesso imediato. Comece hoje, no seu ritmo.</p>
+      <p class="cta-note">Preço de fundador: primeiras 100 vagas. Acesso imediato, comece hoje.</p>
     </div>
   </div>
 </header>
+
+<section class="video">
+  <div class="wrap">
+    <p class="lab c">Um recado meu pra você</p>
+    <div class="vbox">
+      <video controls playsinline preload="metadata" poster="img/vsl-poster.jpg">
+        <source src="img/vsl.mp4" type="video/mp4">
+      </video>
+    </div>
+    <p class="vcap">Um minuto. Por que criei o Liderando Sem Título, e pra quem é.</p>
+  </div>
+</section>
 
 <section class="trust">
   <div class="wrap">
@@ -289,7 +328,7 @@ footer .legal a:hover{color:var(--accent)}
 <section class="aulas">
   <div class="wrap">
     <p class="lab">O conteúdo</p>
-    <h2>As 10 aulas do treinamento</h2>
+    <h2>As 13 aulas do treinamento</h2>
     <p>Aulas curtas, uma lição por vez, no seu ritmo. Cada uma termina com uma parte do seu Mapa pra preencher no Caderno.</p>
     <div class="grid">
       <div class="card"><div class="tag">Aula 1 · Gravado</div><h3>Sem o Crachá</h3><p>Identidade sem cargo: o que é seu e o que é do crachá.</p></div>
@@ -302,6 +341,9 @@ footer .legal a:hover{color:var(--accent)}
       <div class="card"><div class="tag">Aula 8 · Gravado</div><h3>A Conversa Difícil</h3><p>Confiança: a verdade dita sem usar o poder do cargo.</p></div>
       <div class="card"><div class="tag">Aula 9 · Gravado</div><h3>O Seu Padrão nº1</h3><p>Autoconsciência: enxergar o padrão que te derruba sempre no mesmo lugar.</p></div>
       <div class="card"><div class="tag">Aula 10 · Gravado</div><h3>Ler a Si Mesmo</h3><p>Inteligência emocional e autoconhecimento: reconhecer o que você sente e conduzir a emoção antes que ela conduza você.</p></div>
+      <div class="card"><div class="tag">Aula 11 · Gravado</div><h3>O Gatilho</h3><p>Gatilhos emocionais: reconhecer o que te dispara antes que ele comande a sua reação.</p></div>
+      <div class="card"><div class="tag">Aula 12 · Gravado</div><h3>Encerramento</h3><p>O fechamento da Fase 1: a sua liderança reunida, do jeito que você passou a enxergar.</p></div>
+      <div class="card"><div class="tag">Aula 13 · Gravado</div><h3>Próximo Passo</h3><p>O que reconstruir primeiro, com o seu Mapa na mão, e por onde seguir depois.</p></div>
     </div>
   </div>
 </section>
@@ -377,21 +419,28 @@ footer .legal a:hover{color:var(--accent)}
 <section class="offer" id="oferta">
   <div class="wrap">
     <div class="offerbox">
+      <div class="stamp"><b>Fundador</b><span>Primeiras 100 vagas</span></div>
       <div><img class="ocov" src="img/curso.jpg" alt="Capa do treinamento STRIPPED · Liderando Sem Título"></div>
       <div class="odet">
-        <p class="otag">O treinamento</p>
+        <p class="otag">O treinamento completo</p>
         <p class="ttl">STRIPPED · Liderando Sem Título</p>
-        <p class="desc">O método gravado, em 10 aulas, no seu ritmo.</p>
+        <p class="desc">O método gravado, em 13 aulas, no seu ritmo, com o Caderno do Mapa e um bônus.</p>
         <ul class="inc">
-          <li>As 10 aulas gravadas, uma lição por vez</li>
-          <li>O Caderno do Mapa de Identidade e Influência (PDF)</li>
-          <li>Acesso imediato, no seu ritmo, pra sempre</li>
+          <li><span class="iv">As 13 aulas gravadas, uma lição por vez <b class="pv">R$397</b></span></li>
+          <li><span class="iv">O Caderno do Mapa de Identidade e Influência (PDF) <b class="pv">R$97</b></span></li>
+          <li class="bonus"><span class="iv">Bônus: O Guia da Conversa Difícil (PDF) <b class="pv">R$67</b></span></li>
+          <li>Acesso imediato e vitalício, no seu ritmo</li>
           <li>Garantia de 7 dias, risco zero</li>
         </ul>
+        <div class="valrow">Tudo isso vale <s>R$561</s></div>
         <div class="price"><small>R$</small>297</div>
-        <p class="parc">à vista no Pix, ou em até 12x no cartão</p>
+        <p class="parc">preço de fundador da Fase 1, à vista no Pix ou em até 12x no cartão</p>
+        <p class="reframe">Em até 12x, dá <b>menos de R$25 por mês</b>. Menos que um almoço, por algo que fica com você pra sempre.</p>
         <a class="cta" href="https://pay.hotmart.com/Y108191253K?checkoutMode=10" target="_blank" rel="noopener">Quero entrar agora por R$297</a>
-        <div class="otrust"><span>Acesso imediato</span><span>Garantia de 7 dias</span><span>Pagamento seguro pela Hotmart</span></div>
+        <p class="foundernote">Preço de fundador, válido para os primeiros 100 alunos. Depois dele, sobe.</p>
+        <div class="secure"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#E0601C" stroke-width="2.4"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>Compra 100% segura, processada pela Hotmart</div>
+        <div class="pays"><span>Pix</span><span>Cartão 12x</span><span>Boleto</span></div>
+        <div class="otrust"><span>Acesso imediato</span><span>Garantia de 7 dias</span><span>Dados protegidos</span></div>
       </div>
     </div>
   </div>
@@ -413,12 +462,14 @@ footer .legal a:hover{color:var(--accent)}
   <div class="wrap">
     <p class="lab">Dúvidas</p>
     <h2>Perguntas que todo mundo faz</h2>
-    <details><summary>É ao vivo ou gravado?</summary><p>Gravado. São 10 aulas curtas que você assiste no seu ritmo, quantas vezes quiser, e preenche o seu Mapa conforme avança.</p></details>
+    <details><summary>É ao vivo ou gravado?</summary><p>Gravado. São 13 aulas curtas que você assiste no seu ritmo, quantas vezes quiser, e preenche o seu Mapa conforme avança.</p></details>
     <details><summary>Como eu recebo depois de pagar?</summary><p>Na hora. Assim que o pagamento é aprovado, a Hotmart manda o acesso no seu e-mail.</p></details>
     <details><summary>Quanto tempo leva?</summary><p>As aulas são curtas e dá pra fazer em poucos dias. Mas o Caderno é seu pra sempre, pra voltar quando quiser.</p></details>
     <details><summary>Preciso ter lido o livro STRIPPED antes?</summary><p>Não. O treinamento funciona sozinho. Mas se você já leu o livro, ele aprofunda tudo na prática.</p></details>
     <details><summary>Preciso ter cargo de chefia?</summary><p>Não. Serve tanto pra quem já lidera quanto pra quem quer começar sabendo quem já é.</p></details>
     <details><summary>Posso parcelar?</summary><p>Pode. R$297 à vista no Pix, ou em até 12x no cartão pela Hotmart.</p></details>
+    <details><summary>Por que o preço é de fundador?</summary><p>Porque esta é a Fase 1, a primeira turma do método, e o preço de R$297 vale para os primeiros 100 alunos. Depois dos 100, o valor sobe. Quem entra de fundador agora paga o menor preço que o treinamento vai ter e mantém o acesso pelo que pagou.</p></details>
+    <details><summary>O que é o bônus "O Guia da Conversa Difícil"?</summary><p>Um guia em PDF pra conduzir aquela conversa que todo líder adia: o feedback duro, o limite, a verdade que precisa ser dita sem usar o poder do cargo. Entra junto, sem custo nenhum.</p></details>
   </div>
 </section>
 
@@ -438,6 +489,11 @@ footer .legal a:hover{color:var(--accent)}
     <p class="legal"><a href="termos.html">Termos e Condições</a> · <a href="privacidade.html">Política de Privacidade</a></p>
   </div>
 </footer>
+
+<div class="stickybar">
+  <div class="sp"><b>R$297</b><small>Preço de fundador</small></div>
+  <a class="cta" href="https://pay.hotmart.com/Y108191253K?checkoutMode=10" target="_blank" rel="noopener">Quero entrar</a>
+</div>
 
 </body>
 </html>
