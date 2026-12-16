@@ -225,6 +225,31 @@ footer small{font-size:.78rem;letter-spacing:.04em;text-transform:uppercase}
 footer .legal{margin:16px 0 0;font-size:.82rem}
 footer .legal a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
 footer .legal a:hover{color:var(--accent)}
+
+/* Oferta: bonus, reframe, selos de seguranca */
+.inc li.bonus{color:var(--ink);font-weight:600}
+.inc li.bonus::before{content:"★";color:var(--accent)}
+.reframe{font-size:.92rem;color:var(--soft);margin:0 0 16px}
+.reframe b{color:var(--ink)}
+.secure{display:flex;align-items:center;gap:8px;margin:14px 0 10px;font-size:.84rem;color:var(--soft)}
+.secure svg{flex:0 0 auto;color:var(--accent)}
+.pays{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 4px}
+.pays span{font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);background:var(--band);border:1px solid var(--line);border-radius:4px;padding:5px 10px}
+@media(max-width:720px){.secure,.pays{justify-content:center}}
+
+/* Video section (VSL com a voz clonada do JC) */
+.video .vbox>video{width:100%;height:100%;object-fit:cover;display:block;background:#14110d}
+
+/* CTA fixo no mobile */
+.stickybar{display:none}
+@media(max-width:720px){
+  .stickybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;align-items:center;gap:12px;background:rgba(20,17,13,.97);backdrop-filter:blur(6px);border-top:1px solid rgba(255,255,255,.1);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+  .stickybar .sp{line-height:1.1;color:#fff}
+  .stickybar .sp b{display:block;font-family:var(--disp);font-weight:400;font-size:1.4rem;color:#fff}
+  .stickybar .sp small{font-size:.68rem;color:#C9BBA6;text-transform:uppercase;letter-spacing:.06em}
+  .stickybar .cta{flex:1;padding:14px 16px;font-size:.92rem;box-shadow:none;white-space:nowrap}
+  body{padding-bottom:74px}
+}
 </style>
 </head>
 <body>
@@ -250,21 +275,31 @@ footer .legal a:hover{color:var(--accent)}
   </div>
 </header>
 
-<!-- BLOCO 2: capa + um review de 5 estrelas de cada lado (estilo Atomic Habits). Os .rev.ph sao PLACEHOLDERS: trocar pelos depoimentos REAIS que o JC enviar (remover a classe ph). -->
+<section class="video">
+  <div class="wrap">
+    <p class="lab c">Um recado meu pra você</p>
+    <div class="vbox">
+      <video controls playsinline preload="metadata" poster="img/vsl-poster.jpg">
+        <source src="img/vsl.mp4" type="video/mp4">
+      </video>
+    </div>
+    <p class="vcap">Por que escrevi STRIPPED de dentro de uma cela, e pra quem ele é.</p>
+  </div>
+</section>
+
+<!-- BLOCO 2: capa + trecho real do livro de cada lado (sem review de cliente). -->
 <section class="showcase">
   <div class="g">
     <div class="rev">
-      <div class="stars">★★★★★</div>
-      <p class="q">"STRIPPED não é uma leitura confortável. É uma leitura que faz falta."</p>
-      <p class="who">Empresária e CEO</p>
-      <p class="role">Belo Horizonte, MG</p>
+      <p class="q">"A liderança que passamos a carreira inteira construindo, muitas vezes, não é nossa. Tire a estrutura, e a maior parte dela desaparece."</p>
+      <p class="who">Trecho de STRIPPED</p>
+      <p class="role">Prólogo</p>
     </div>
     <div class="cover"><img src="img/cover.jpg" alt="Capa do livro STRIPPED, de J.C. Dias" width="268" height="398"></div>
     <div class="rev right">
-      <div class="stars">★★★★★</div>
-      <p class="q">"Não terminei pensando em como ser um executivo melhor. Terminei pensando em como ser um líder melhor."</p>
-      <p class="who">Diretor Executivo</p>
-      <p class="role">São Paulo, SP</p>
+      <p class="q">"Foi bom ter você na sala. Não na cabeceira dela. Nela."</p>
+      <p class="who">Trecho de STRIPPED</p>
+      <p class="role">Epílogo</p>
     </div>
   </div>
 </section>
@@ -392,20 +427,19 @@ footer .legal a:hover{color:var(--accent)}
   </div>
 </section>
 
-<!-- ELOGIOS AO LIVRO: trocar os .pcard.ph pelos depoimentos REAIS (remover a classe ph). Pode ter de 4 a 8; apague os que sobrarem. -->
+<!-- AUTORIDADE: o livro testa na cela as ideias dos maiores nomes da liderança. Tudo verdadeiro (apêndice do livro). -->
 <section class="praise">
   <div class="pwrap">
-    <p class="lab c">Elogios ao livro</p>
-    <h2 class="center">O que estão dizendo sobre o <span class="accent">STRIPPED</span></h2>
+    <p class="lab c">Nos ombros de gigantes</p>
+    <h2 class="center">STRIPPED põe à prova os maiores nomes da <span class="accent">liderança</span></h2>
+    <p class="center" style="max-width:560px;margin:0 auto">Vinte anos estudando liderança e psicologia, e então a prova final: uma cela, sem cargo, sem plateia. As ideias que todo mundo cita, testadas onde não dá pra fingir. A maioria se sustentou.</p>
     <div class="pg">
-      <div class="pcard"><div class="stars">★★★★★</div><p class="q">"Sempre acreditei que um bom líder precisava ter respostas rápidas e resolver todos os problemas. O capítulo sobre a intervenção me fez enxergar que, muitas vezes, eu não ajudava minha equipe a crescer porque precisava ser aquele que resolvia tudo. Uma leitura desconfortável, mas necessária."</p><p class="who">Gerente Industrial</p><p class="role">Curitiba, PR</p></div>
-      <div class="pcard"><div class="stars">★★★★★</div><p class="q">"O que mais me marcou foi a reflexão sobre a cultura que deixamos nas pessoas. Ela é construída nas pequenas atitudes de cada dia, e o livro mostra isso de uma forma muito humana. Gostaria de ver essa leitura nas mãos de todos os gestores da empresa."</p><p class="who">Diretor de Recursos Humanos</p><p class="role">Porto Alegre, RS</p></div>
-      <div class="pcard"><div class="stars">★★★★★</div><p class="q">"O livro me fez olhar para uma questão que eu sempre evitava: como me comporto quando ninguém está me observando? A parte sobre integridade e os pequenos atalhos do dia a dia foi especialmente forte. Recomendo pra quem já lidera e acha que não tem mais nada a aprender."</p><p class="who">Gerente Comercial</p><p class="role">Rio de Janeiro, RJ</p></div>
-      <div class="pcard"><div class="stars">★★★★★</div><p class="q">"O autor transforma situações extremas em reflexões que se aplicam direto à rotina de quem lidera. O capítulo sobre o silêncio me fez perceber quantas vezes eu ocupava todo o espaço nas reuniões sem deixar minha equipe pensar. É um livro que pretendo reler."</p><p class="who">Diretor de Operações</p><p class="role">Joinville, SC</p></div>
-      <div class="pcard"><div class="stars">★★★★★</div><p class="q">"Depois de um acidente gravíssimo, o primeiro pensamento do autor foi sobre uma reunião de trabalho. Quantas vezes fazemos o mesmo, colocando o trabalho acima de tudo? Esse livro me fez pensar na minha empresa, mas principalmente na minha esposa e nos meus filhos."</p><p class="who">Empresário</p><p class="role">Goiânia, GO</p></div>
-      <div class="pcard"><div class="stars">★★★★★</div><p class="q">"A leitura me ajudou a perceber que autoridade não precisa ser demonstrada a cada reunião. Ela também é construída pela consistência, pela escuta e pelo respeito. Foi importante encontrar um livro que fala de liderança sem romantizar o poder."</p><p class="who">Coordenadora de Equipes</p><p class="role">Recife, PE</p></div>
-      <div class="pcard"><div class="stars">★★★★★</div><p class="q">"O autor não tenta vender uma fórmula pronta. Ele apresenta as próprias contradições, erros e descobertas, e isso traz muita credibilidade. A discussão sobre construir uma equipe que não dependa o tempo inteiro do líder me fez repensar como estou estruturando minha empresa."</p><p class="who">CEO e Fundador de Startup</p><p class="role">Florianópolis, SC</p></div>
-      <div class="pcard"><div class="stars">★★★★★</div><p class="q">"Depois de quase três décadas em posições de liderança, achei que já tinha uma compreensão sólida do assunto. STRIPPED me mostrou perguntas que eu nunca tinha feito a mim mesmo. Cargos acabam, empresas mudam e resultados são esquecidos. O impacto que deixamos nas pessoas permanece."</p><p class="who">Presidente de Empresa</p><p class="role">Campinas, SP</p></div>
+      <div class="pcard"><p class="q">A última liberdade humana é escolher a sua resposta a qualquer circunstância. Numa cela, isso deixou de ser teoria e virou prática diária.</p><p class="who">Viktor Frankl</p><p class="role">Em Busca de Sentido</p></div>
+      <div class="pcard"><p class="q">Comece pelo porquê. No conforto, a pergunta produz uma resposta ensaiada. Sob pressão, produz a resposta honesta.</p><p class="who">Simon Sinek</p><p class="role">Comece pelo Porquê</p></div>
+      <div class="pcard"><p class="q">Vulnerabilidade não é fraqueza, é a base da confiança. A palavra honesta, dita com cuidado, foi a coisa mais poderosa que presenciei lá dentro.</p><p class="who">Brené Brown</p><p class="role">A Coragem para Liderar</p></div>
+      <div class="pcard"><p class="q">Liderança é influência, nada mais, nada menos. Passei anos lendo isso como influência sobre resultados. Hoje leio como influência sobre pessoas.</p><p class="who">John C. Maxwell</p><p class="role">O Livro de Ouro da Liderança</p></div>
+      <div class="pcard"><p class="q">Os líderes mais duráveis não são os mais impressionantes. São os mais consistentes. Cheguei à mesma conclusão por um caminho que não recomendo.</p><p class="who">Jim Collins</p><p class="role">Empresas Feitas para Vencer</p></div>
+      <div class="pcard"><p class="q">Liderar é servir. STRIPPED trata do passo anterior: antes de servir, é preciso se despir do cargo, da vaidade, do ego.</p><p class="who">James C. Hunter</p><p class="role">O Monge e o Executivo</p></div>
     </div>
   </div>
 </section>
@@ -416,19 +450,23 @@ footer .legal a:hover{color:var(--accent)}
       <div class="stamp"><b>Disponível</b><span>Acesso imediato</span></div>
       <div><img class="ocov" src="img/cover.jpg" alt="Capa do ebook STRIPPED, de J.C. Dias"></div>
       <div class="odet">
-        <p class="otag">O livro</p>
+        <p class="otag">O livro completo</p>
         <p class="ttl">STRIPPED</p>
-        <p class="desc">A liderança que ninguém pode te tirar, em eBook.</p>
+        <p class="desc">A liderança que ninguém pode te tirar, em eBook. Leia hoje.</p>
         <ul class="inc">
           <li>O livro completo: as 3 partes e os 18 capítulos</li>
           <li>A pergunta-espelho ao fim de cada capítulo, pra aplicar na sua liderança</li>
+          <li class="bonus">Bônus incluído: o Guia dos 4 Frameworks de Liderança, os ossos do livro prontos pra usar com você e com a sua equipe</li>
           <li>eBook pra ler no celular, tablet ou computador, quando quiser</li>
           <li>Acesso na hora, direto no seu e-mail</li>
         </ul>
         <div class="price"><small>R$</small>67</div>
         <p class="parc">à vista no Pix, ou em até 12x no cartão</p>
+        <p class="reframe">Menos que um almoço, por uma liderança que <b>ninguém pode te tirar</b>.</p>
         <a class="cta" href="https://pay.hotmart.com/U108185543N" target="_blank" rel="noopener">Quero o livro por R$67</a>
-        <div class="otrust"><span>Acesso imediato</span><span>Garantia de 7 dias</span><span>Pagamento seguro pela Hotmart</span></div>
+        <div class="secure"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l7 3v6c0 4.5-3 8-7 11-4-3-7-6.5-7-11V5l7-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Compra 100% segura, processada pela Hotmart</div>
+        <div class="pays"><span>Pix</span><span>Cartão 12x</span><span>Boleto</span></div>
+        <div class="otrust"><span>Acesso imediato</span><span>Garantia de 7 dias</span><span>Dados protegidos</span></div>
       </div>
     </div>
   </div>
@@ -474,6 +512,11 @@ footer .legal a:hover{color:var(--accent)}
     <p class="legal"><a href="termos.html">Termos e Condições</a> · <a href="privacidade.html">Política de Privacidade</a></p>
   </div>
 </footer>
+
+<div class="stickybar">
+  <div class="sp"><b>R$67</b><small>Acesso imediato</small></div>
+  <a class="cta" href="https://pay.hotmart.com/U108185543N" target="_blank" rel="noopener">Quero o livro</a>
+</div>
 
 </body>
 </html>
