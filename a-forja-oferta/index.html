@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Líder Sem Título · A Forja</title>
+<meta name="description" content="A Forja é a mentoria de liderança de 90 dias, ao vivo com J.C. Dias, para quem é obedecido pelo cargo e quer ser seguido pelo caráter. Apenas 10 vagas. Próxima turma: 1º de março de 2027.">
+<meta property="og:title" content="Líder Sem Título · A Forja, com J.C. Dias">
+<meta property="og:description" content="90 dias, ao vivo, para se tornar o líder que as pessoas seguem por vontade. Apenas 10 vagas. Próxima turma: 1º de março de 2027.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jcdias.com/a-forja/">
+
+<meta name="theme-color" content="#F5F3EF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+/* Líder Sem Título · A Forja (R$1.997, high-ticket ao vivo). Estilo Hyper Island, SEM kart.
+   Estrutura própria, focada em VALOR (transformação, entregáveis, value stack, ancoragem). Sem bio longa. */
+:root{
+  --bg:#F5F3EF; --bg2:#FFFFFF; --band:#EFEDE7;
+  --ink:#191714; --muted:#726D64; --soft:#403B34;
+  --accent:#E0601C; --accent-dk:#C8521A; --accent-l:#F2843A;
+  --line:#E4E0D7;
+  color-scheme: light;
+  --disp:"Anton", Impact, "Arial Narrow", sans-serif;
+  --sans:"Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;display:block}
+.wrap{max-width:740px;margin:0 auto;padding-inline:22px}
+section{padding-block:52px}
+h2{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.98;font-size:clamp(1.9rem,6.8vw,3rem);margin:0 0 18px}
+.accent{color:var(--accent)}
+p{margin:0 0 16px;color:var(--soft)}
+p.big{font-size:clamp(1.05rem,3.4vw,1.2rem);color:#34302a}
+b{color:var(--ink);font-weight:700}
+.lab{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin:0 0 16px;display:flex;align-items:center;gap:10px}
+.lab::before{content:"";width:26px;height:2px;background:var(--accent);flex:0 0 auto}
+.lab.c{justify-content:center}
+.center{text-align:center}
+.band{background:var(--band)}
+
+.topbar{border-bottom:1px solid var(--line);background:var(--bg2)}
+.logo{display:flex;align-items:center;justify-content:center;padding-block:14px}
+.logo img{height:36px;width:auto}
+
+/* HERO foto escura */
+.hero{position:relative;background:#14110d;overflow:hidden}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:58% 20%}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,15,11,.42) 0%,rgba(18,15,11,.62) 46%,rgba(12,10,7,.92) 100%);z-index:1}
+.hero .inner{position:relative;z-index:3;max-width:1160px;margin:0 auto;padding:88px 22px 56px}
+.hero .col{max-width:560px}
+@media (min-width:880px){
+  .hero .bg img{transform:scale(1.1);transform-origin:66% 18%}
+  .hero .bg::after{background:linear-gradient(95deg,rgba(14,11,7,.93) 0%,rgba(14,11,7,.66) 38%,rgba(14,11,7,.22) 66%,rgba(14,11,7,.06) 100%)}
+}
+@media (max-width:879px){.hero .col{max-width:none}}
+.hero .eyebrow{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#E6C9A6;margin:0 0 22px;display:flex;align-items:center;gap:10px}
+.hero .eyebrow::before{content:"";width:28px;height:2px;background:var(--accent-l);flex:0 0 auto}
+.hero h1{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(2.6rem,9.5vw,4.6rem);line-height:1.02;letter-spacing:.01em;margin:0 0 22px;color:#fff}
+.hero h1 .accent{color:var(--accent-l)}
+.hero .sub{font-size:clamp(1.04rem,3.5vw,1.2rem);color:#E7DECF;max-width:50ch;margin:0 0 32px}
+.hero .sub b{color:#fff;font-weight:600}
+.cta{display:inline-block;font-family:var(--sans);font-size:1.02rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:#fff;background:var(--accent);border:0;border-radius:4px;padding:17px 32px;cursor:pointer;text-decoration:none;box-shadow:0 14px 26px -12px rgba(224,96,28,.7);transition:transform .12s ease, background .15s ease}
+.cta:hover{background:var(--accent-dk)}
+.cta:active{transform:translateY(1px)}
+.cta-note{font-size:.85rem;color:var(--muted);margin:12px 0 0}
+.hero .cta-note{color:#B7A994}
+
+/* antes / depois */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.bacol{border:1px solid var(--line);border-radius:12px;padding:26px 24px}
+.bacol.out{background:var(--bg2);border-color:var(--accent);box-shadow:0 26px 50px -30px rgba(40,30,10,.4)}
+.bah{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0 0 18px}
+.bacol.in .bah{color:var(--muted)}
+.bacol.out .bah{color:var(--accent)}
+.bacol .row{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+.bacol .row:last-child{margin-bottom:0}
+.bacol .ic{flex:0 0 auto;font-weight:800;font-size:1rem;line-height:1.5}
+.bacol.in .ic{color:var(--muted)}
+.bacol.out .ic{color:var(--accent)}
+.bacol p{margin:0;font-size:.95rem}
+.bacol.in p{color:var(--muted)}
+@media(max-width:640px){.ba{grid-template-columns:1fr}}
+
+/* marcos / entregaveis */
+.marcos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:4px}
+.marco{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:24px 20px}
+.marco .mn{font-family:var(--disp);font-weight:400;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.marco h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:1.3rem;letter-spacing:.01em;margin:8px 0 8px;color:var(--ink);line-height:1}
+.marco p{margin:0;font-size:.92rem}
+@media(max-width:620px){.marcos{grid-template-columns:1fr}}
+
+/* sobre o autor */
+.author{display:grid;grid-template-columns:1fr;gap:26px}
+.aphoto img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:42% 22%;border-radius:12px;border:1px solid var(--line)}
+@media(min-width:720px){
+  .author{grid-template-columns:320px 1fr;gap:36px;align-items:start}
+  .aphoto{position:sticky;top:24px}
+  .aphoto img{aspect-ratio:4/5}
+}
+
+/* listas */
+.rowlist .row{display:flex;gap:14px;align-items:flex-start;margin-bottom:15px}
+.rowlist .row:last-child{margin-bottom:0}
+.rowlist .ck{color:var(--accent);font-weight:800;flex:0 0 auto;font-size:1.1rem;line-height:1.5}
+.rowlist b{color:var(--ink)}
+
+/* value stack */
+.stack{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:clamp(26px,5vw,38px) clamp(22px,4vw,34px);box-shadow:0 34px 64px -30px rgba(40,30,10,.45);max-width:640px;margin:0 auto}
+.srow{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:12px 0;border-top:1px solid var(--line)}
+.srow:first-of-type{border-top:0}
+.srow .sn{color:var(--soft);font-size:.98rem}
+.srow .sn b{color:var(--ink)}
+.srow .sv{color:var(--muted);font-size:.92rem;white-space:nowrap}
+.srow.bonus .sn b{color:var(--accent-dk)}
+.ssum{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;padding-top:16px;border-top:2px solid var(--ink)}
+.ssum .l{font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:.04em;font-size:.86rem}
+.ssum .v{font-family:var(--disp);font-weight:400;font-size:1.7rem;color:var(--muted);text-decoration:line-through}
+.pay{text-align:center;margin-top:26px}
+.pay .plab{font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;color:var(--accent);font-weight:700}
+.pay .price{font-family:var(--disp);font-weight:400;font-size:clamp(3rem,10vw,4rem);color:var(--ink);line-height:.92;margin-top:8px}
+.pay .price small{font-size:1.2rem;color:var(--muted);vertical-align:top;margin-right:3px}
+.pay .parc{color:var(--muted);font-size:.92rem;margin-top:4px}
+.stack .cta{display:block;width:100%;text-align:center;margin-top:22px}
+.scar{text-align:center;color:var(--muted);font-size:.9rem;margin:16px auto 0;max-width:460px}
+.scar b{color:var(--accent-dk)}
+
+/* garantia */
+.guarantee{display:flex;gap:18px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:22px}
+.seal{flex:0 0 auto;width:66px;height:66px;border-radius:50%;border:2px solid var(--accent);color:var(--accent);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--disp);font-weight:400;line-height:1;text-align:center}
+.seal .num{font-size:1.7rem}
+.seal .lbl{font-size:.52rem;letter-spacing:.14em;text-transform:uppercase;margin-top:2px}
+.guarantee h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:1.25rem;margin:0 0 5px;letter-spacing:.01em}
+.guarantee p{margin:0;font-size:.95rem}
+
+.faq details{border-top:1px solid var(--line);padding:16px 0}
+.faq details:first-of-type{border-top:0}
+.faq summary{font-weight:700;font-size:1.05rem;cursor:pointer;list-style:none;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-weight:700;font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:12px 0 0}
+
+/* closer */
+.closer{position:relative;background:#14110d;color:#fff;overflow:hidden;text-align:center}
+.closer .bg{position:absolute;inset:0}
+.closer .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.closer .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,14,9,.78),rgba(10,8,5,.93))}
+.closer .inner{position:relative;max-width:640px;margin:0 auto;padding:60px 22px}
+.closer h2{color:#fff;font-size:clamp(2.1rem,7vw,3.2rem)}
+.closer p{color:#E7DECF}
+
+footer{text-align:center;color:var(--muted);padding-block:40px;background:var(--bg2);border-top:1px solid var(--line)}
+footer .line{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:1.25rem;color:var(--ink);margin:0 0 8px;letter-spacing:.01em}
+footer small{font-size:.78rem;letter-spacing:.04em;text-transform:uppercase}
+footer .legal{margin:16px 0 0;font-size:.82rem}
+footer .legal a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+footer .legal a:hover{color:var(--accent)}
+</style>
+<script src="/assets/js/medicao.js" data-produto="U108240157U" defer></script>
+</head>
+<body>
+<div style="background:#16A34A;color:#fff;text-align:center;padding:14px 18px;font:600 17px/1.4 system-ui,-apple-system,sans-serif">✓ Pedido confirmado. O acesso ao Liderando Sem Título chega no seu e-mail. Antes de sair, veja o próximo passo: a mentoria ao vivo, com acompanhamento de perto.</div>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="logo"><img src="/a-forja/img/logo-preta.png" alt="J.C. Dias" width="145" height="36"></div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="bg">
+    <img src="/a-forja/img/hero.jpg" alt="J.C. Dias conduzindo ao vivo">
+  </div>
+  <div class="inner">
+    <div class="col">
+      <p class="eyebrow">Líder Sem Título · A Forja</p>
+      <h1>Em 90 dias, torne-se o líder que as pessoas <span class="accent">escolhem</span> seguir.</h1>
+      <p class="sub"><b>A Forja</b> é a mentoria de liderança de <b>90 dias, ao vivo comigo</b>, para quem está cansado de ser obedecido pelo cargo e quer ser seguido pelo caráter. Você reconstrói a sua liderança sobre o que ninguém pode te tirar. <b>Apenas 10 vagas.</b></p>
+      <a class="cta"  href="#comprar" data-rolar>Quero uma das 10 vagas</a>
+      <p class="cta-note">A próxima turma começa 1º de março de 2027. São só 10 vagas.</p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap author">
+    <div class="aphoto"><img src="/a-forja/img/palco.jpg" alt="J.C. Dias" width="1440" height="960"></div>
+    <div class="atext">
+      <p class="lab">Quem conduz</p>
+      <h2>Eu não aprendi liderança na teoria. Aprendi quando tiraram <span class="accent">tudo</span> de mim.</h2>
+      <p class="big">Eu tinha nome, rotina e uma vida construída. De um dia pro outro, fui parar no lugar mais duro que existe, onde não sobra título, nem crachá, nem discurso. Só sobra quem você é de verdade.</p>
+      <p>Foi ali, sem nada pra me esconder atrás, que eu entendi o que é liderança: não é o que te entregam quando você chega, é o que permanece quando tiram tudo de você. Em vez de afundar, eu reconstruí. Escrevi, um livro atrás do outro, o que hoje virou este método. Saí e levantei quatro negócios do zero.</p>
+      <p>A Forja é esse caminho destilado. Não é teoria de quem leu sobre reconstrução, é o processo de quem foi obrigado a reconstruir, e reconstruiu.</p>
+      <p>Por isso eu não vendo mais um curso. Informação você já tem de sobra. O que muda um líder não é saber mais, é ser levado por um processo, com acompanhamento de perto, até virar quem você é. A Forja não é treinamento pra assistir no sofá, é uma mentoria de 90 dias, ao vivo, com um grupo pequeno, pra você sair outro líder do outro lado.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="lab">O custo de não mudar</p>
+    <h2>O mais caro é continuar <span class="accent">como está</span>.</h2>
+    <p class="big">Mais um ano sendo obedecido e não seguido. Mais um bom profissional pedindo demissão porque não aguentou a sua liderança. Mais um projeto que trava quando você sai da sala. Mais uma conversa difícil adiada até virar um problema grande.</p>
+    <p>Isso tem um preço, e ele é cobrado todo mês, em gente, em resultado e em noites mal dormidas. A Forja custa uma fração disso, uma vez só.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="lab">A transformação</p>
+    <h2>O líder que entra. O líder que <span class="accent">sai</span>.</h2>
+    <div class="ba">
+      <div class="bacol in">
+        <p class="bah">Quem entra</p>
+        <div class="row"><span class="ic">×</span><p>Lidera pelo cargo e pela cobrança.</p></div>
+        <div class="row"><span class="ic">×</span><p>É obedecido, mas não seguido.</p></div>
+        <div class="row"><span class="ic">×</span><p>Reage no impulso: explode ou foge da conversa difícil.</p></div>
+        <div class="row"><span class="ic">×</span><p>Carrega tudo sozinho, porque não confia.</p></div>
+        <div class="row"><span class="ic">×</span><p>Repete o mesmo erro sem saber qual é o próprio padrão.</p></div>
+      </div>
+      <div class="bacol out">
+        <p class="bah">Quem sai</p>
+        <div class="row"><span class="ic">→</span><p>Lidera pelo caráter e pela influência que é sua.</p></div>
+        <div class="row"><span class="ic">→</span><p>É seguido por vontade, mesmo sem precisar mandar.</p></div>
+        <div class="row"><span class="ic">→</span><p>Responde com sangue frio quando a pressão aperta.</p></div>
+        <div class="row"><span class="ic">→</span><p>Delega e constrói um time que anda sem ele na sala.</p></div>
+        <div class="row"><span class="ic">→</span><p>Conhece o próprio padrão e tem um plano pra aplicar.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="lab">O que fica com você</p>
+    <h2>Três entregáveis que você leva <span class="accent">pra vida</span></h2>
+    <p>Não são certificados de parede. São três ferramentas que você constrói durante os 90 dias e usa pra sempre, em qualquer cargo, em qualquer empresa.</p>
+    <div class="marcos">
+      <div class="marco"><div class="mn">Marco 1</div><h3>Mapa de Identidade e Influência</h3><p>Quem você é como líder, sem o cargo. O ponto de partida honesto.</p></div>
+      <div class="marco"><div class="mn">Marco 2</div><h3>Código Pessoal de Liderança</h3><p>As suas regras inegociáveis. Como você decide quando aperta.</p></div>
+      <div class="marco"><div class="mn">Marco 3</div><h3>Plano de Liderança de 90 Dias</h3><p>O que você vai construir e mudar, dia após dia, depois do programa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band rowlist">
+  <div class="wrap">
+    <p class="lab">Como funciona</p>
+    <h2>90 dias, seis sessões ao vivo <span class="accent">comigo</span></h2>
+    <p>A Forja é uma mentoria em grupo. Você atravessa os 90 dias comigo e com uma turma de no máximo dez pessoas, assim:</p>
+    <div class="row"><span class="ck">→</span><p><b>Seis sessões de mentoria ao vivo comigo</b>, uma a cada quinze dias, em grupo pequeno. Você entra com o seu caso real e eu resolvo ao vivo, na frente da turma: a cadeira quente, onde todo mundo aprende no caso do outro.</p></div>
+    <div class="row"><span class="ck">→</span><p><b>Uma sessão individual comigo no começo</b>, só sua, pra mapear onde a sua liderança está hoje e o que atacar primeiro. É daqui que sai o foco dos seus 90 dias.</p></div>
+    <div class="row"><span class="ck">→</span><p><b>Três fases:</b> Despir (quem você é sem o cargo), Reconstruir (por que você lidera) e Liberar (o que você constrói e deixa nas pessoas).</p></div>
+    <div class="row"><span class="ck">→</span><p><b>A Mesa de Líderes:</b> o grupo exclusivo da turma no WhatsApp, pra você perguntar no dia a dia, direto comigo e com o grupo, não só nos encontros. Toda sessão ao vivo abre respondendo as perguntas que você trouxe na quinzena.</p></div>
+    <div class="row"><span class="ck">→</span><p><b>Replays vitalícios</b> de todos os encontros, e o direito de voltar e reassistir a travessia em qualquer turma futura, sem pagar de novo.</p></div>
+    <div class="row"><span class="ck">→</span><p><b>O Caderno do Líder Sem Título</b>, o workbook que guia a aplicação do começo ao fim, uma atividade por semana.</p></div>
+    <div class="row"><span class="ck">→</span><p><b>Três bônus</b> que derrubam as desculpas: As Conversas Difíceis, O Protocolo da Pressão e Por Que Você Já Tentou e Não Mudou.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="lab">Exclusividade real</p>
+    <h2>Por que só <span class="accent">10 vagas</span></h2>
+    <p class="big">Isto não é escassez de marketing. É o número de pessoas que eu consigo acompanhar de perto, ao vivo e no grupo, sem transformar os encontros em plateia.</p>
+    <p>São só dez vagas por turma, pra eu conduzir cada pessoa de perto, ao vivo. Não é pra todo mundo, e tudo bem. A Forja é pra quem está disposto a olhar pra dentro e fazer o trabalho, não pra quem quer só mais um certificado.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="lab">Por que agora</p>
+    <h2>A próxima turma começa <span class="accent">1º de março</span>.</h2>
+    <p class="big">A Forja não é um curso gravado para assistir sozinho: são encontros ao vivo, comigo, em grupo pequeno, com acompanhamento de perto, por R$1.997.</p>
+    <p>São só 10 vagas por turma, porque é o que eu consigo acompanhar de perto sem transformar os encontros em plateia. Quando elas fecham, as próximas dez entram na turma seguinte. Se a sua liderança não aguenta mais um ano sendo obedecida e não seguida, a hora de entrar é agora.</p>
+  </div>
+</section>
+
+<section class="offer" id="oferta">
+  <div class="wrap">
+    <p class="lab c center">O investimento</p>
+    <h2 class="center">Tudo que está incluído, e o que <span class="accent">vale</span></h2>
+    <div class="stack">
+      <div class="srow"><span class="sn"><b>6 encontros de mentoria ao vivo em grupo</b> · comigo, um a cada 15 dias</span><span class="sv">R$3.600</span></div>
+      <div class="srow"><span class="sn"><b>1 sessão individual comigo</b> · seu diagnóstico de líder no início</span><span class="sv">R$500</span></div>
+      <div class="srow"><span class="sn">Marco 1 · Mapa de Identidade e Influência</span><span class="sv">R$300</span></div>
+      <div class="srow"><span class="sn">Marco 2 · Código Pessoal de Liderança</span><span class="sv">R$300</span></div>
+      <div class="srow"><span class="sn">Marco 3 · Plano de Liderança de 90 Dias</span><span class="sv">R$300</span></div>
+      <div class="srow"><span class="sn">Mesa de Líderes · grupo exclusivo no WhatsApp</span><span class="sv">R$600</span></div>
+      <div class="srow"><span class="sn">Replays vitalícios · e o direito de reassistir turmas futuras</span><span class="sv">R$400</span></div>
+      <div class="srow"><span class="sn">Caderno do Líder Sem Título</span><span class="sv">R$200</span></div>
+      <div class="srow bonus"><span class="sn"><b>Bônus</b> · As Conversas Difíceis</span><span class="sv">R$297</span></div>
+      <div class="srow bonus"><span class="sn"><b>Bônus</b> · O Protocolo da Pressão</span><span class="sv">R$197</span></div>
+      <div class="srow bonus"><span class="sn"><b>Bônus</b> · Por Que Você Já Tentou e Não Mudou</span><span class="sv">R$147</span></div>
+      <div class="ssum"><span class="l">Valor somado</span><span class="v">R$6.841</span></div>
+      <div class="pay">
+        <div class="plab">O seu investimento</div>
+        <div class="price"><small>R$</small>1.997</div>
+        <div class="parc">à vista, ou em até 12x no cartão</div>
+      </div>
+      <div class="checkout-1click" id="comprar" style="margin:22px auto 0;max-width:460px"><div id="hotmart-sales-funnel"></div></div>
+    </div>
+    <p class="scar"><b>Apenas 10 vagas.</b> A próxima turma começa 1º de março de 2027.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="guarantee">
+      <div class="seal"><span class="num">7</span><span class="lbl">dias</span></div>
+      <div>
+        <h3>Garantia do Primeiro Encontro</h3>
+        <p>Entre, participe do primeiro encontro ao vivo e sinta como é ser conduzido de perto. Se você sair de lá sem sentir que veio pro lugar certo, me diga em até 7 dias depois do encontro e eu devolvo cada centavo. Sem burocracia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <p class="lab">Dúvidas</p>
+    <h2>Perguntas que todo mundo faz</h2>
+    <details><summary>É ao vivo mesmo?</summary><p>Sim, do começo ao fim. A Forja são seis sessões de mentoria ao vivo comigo, uma a cada quinze dias, em grupo pequeno, mais a Mesa de Líderes no WhatsApp pra falar comigo e com a turma entre um encontro e outro. Não é curso gravado pra assistir sozinho. É mentoria ao vivo, e é isso que faz dela uma travessia.</p></details>
+    <details><summary>Por que R$1.997, se mentorias assim custam muito mais?</summary><p>Porque a A Forja é online e em grupo, o que me deixa entregar o mesmo acesso ao vivo de um programa de R$5 a 30 mil por uma fração disso. São só 10 vagas por turma, e o acompanhamento é direto comigo.</p></details>
+    <details><summary>Quantas vagas são?</summary><p>Dez por turma. Limitada de verdade pra eu conseguir acompanhar cada pessoa de perto, ao vivo e no grupo. A sua vaga é confirmada na hora do pagamento, e quando as dez fecham, as próximas entram na turma seguinte.</p></details>
+    <details><summary>Quando começa?</summary><p>A próxima turma começa em 1º de março de 2027, com encontros ao vivo quinzenais. O calendário completo dos seis encontros é combinado com a turma logo no início.</p></details>
+    <details><summary>Tem atendimento individual ou é só em grupo?</summary><p>Os dois. Além dos seis encontros em grupo, você tem uma sessão individual comigo no começo, só sua, pra mapear a sua liderança e definir o foco dos seus 90 dias. É o que faz a travessia ser sua, não genérica.</p></details>
+    <details><summary>E se eu não puder num encontro ao vivo?</summary><p>Os encontros ficam gravados pra você assistir depois. Mas o valor maior está em participar ao vivo, então o calendário é combinado com antecedência.</p></details>
+    <details><summary>Como pago?</summary><p>R$1.997 à vista no Pix, ou em até 12x no cartão, pela Hotmart. A sua vaga é confirmada na hora do pagamento.</p></details>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="bg"><img src="/a-forja/img/palestra.jpg" alt=""></div>
+  <div class="inner">
+    <h2>A sua liderança não precisa do cargo pra existir</h2>
+    <p class="big">A próxima turma começa 1º de março de 2027. São só 10 vagas, garanta a sua.</p>
+    <div style="margin-top:24px"><a class="cta"  href="#comprar" data-rolar>Quero uma das 10 vagas</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="line">Liderança é caráter, não cargo</p>
+    <small>Escola de Líderes · método Líder Sem Título · J.C. Dias</small>
+    <p class="legal"><a href="/a-forja/termos.html">Termos e Condições</a> · <a href="/a-forja/privacidade.html">Política de Privacidade</a></p>
+  </div>
+</footer>
+
+
+<script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+<script>
+checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel');
+document.querySelectorAll('[data-rolar]').forEach(function(el){el.addEventListener('click',function(e){e.preventDefault();if(window.fbq)fbq('trackCustom','Upsell_CTA_Click',{produto:'A Forja',valor:1997});var a=document.getElementById('comprar');if(a)a.scrollIntoView({behavior:'smooth',block:'center'});});});
+</script>
+</body>
+</html>
